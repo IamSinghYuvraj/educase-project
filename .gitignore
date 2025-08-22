@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# transient vendor dumps
+app/devtask_files/
+
 # vercel
 .vercel
 
